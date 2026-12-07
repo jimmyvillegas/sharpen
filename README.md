@@ -84,14 +84,19 @@ No rewrite. You see exactly what's wrong and why, and you fix it.
 
 The skill is a single file: [`sharpen/SKILL.md`](sharpen/SKILL.md).
 
-**Claude Code:** copy the `sharpen` folder into your skills directory:
+**Claude (web, desktop, mobile):**
+
+1. Download this repo and unzip it.
+2. Zip **only the `sharpen` folder**, not the whole repo. The ZIP must contain `sharpen/SKILL.md` at its top level, or Claude won't recognize it.
+3. In Claude, go to **Customize → Skills**, click **+**, then **Create skill → Upload a skill**, and choose your ZIP.
+4. Make sure it's toggled on. If you use Claude Code with the same account, it syncs there automatically.
+
+**Claude Code only:** copy the `sharpen` folder into your skills directory:
 
 ```bash
 mkdir -p ~/.claude/skills
 cp -r sharpen ~/.claude/skills/
 ```
-
-**Claude apps (web and desktop):** zip the `sharpen` folder and upload it in your Skills settings.
 
 ---
 
